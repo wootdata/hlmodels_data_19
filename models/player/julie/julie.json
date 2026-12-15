@@ -20,6 +20,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1633,
+							"texid": 0
+						}
+					],
 					"name": "julie",
 					"polys": 1633,
 					"verts": 858

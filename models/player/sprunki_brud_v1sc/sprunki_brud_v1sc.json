@@ -20,6 +20,28 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 658,
+							"texid": 0
+						}, 
+						{
+							"polys": 84,
+							"texid": 1
+						}, 
+						{
+							"polys": 70,
+							"texid": 2
+						}, 
+						{
+							"polys": 32,
+							"texid": 3
+						}, 
+						{
+							"polys": 58,
+							"texid": 4
+						}
+					],
 					"name": "gordon_body_ref",
 					"polys": 902,
 					"verts": 543

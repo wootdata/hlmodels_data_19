@@ -25,6 +25,92 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 18,
+							"texid": 0
+						}, 
+						{
+							"polys": 17,
+							"texid": 1
+						}, 
+						{
+							"polys": 33,
+							"texid": 2
+						}, 
+						{
+							"polys": 172,
+							"texid": 3
+						}, 
+						{
+							"polys": 52,
+							"texid": 4
+						}, 
+						{
+							"polys": 184,
+							"texid": 5
+						}, 
+						{
+							"polys": 50,
+							"texid": 6
+						}, 
+						{
+							"polys": 38,
+							"texid": 7
+						}, 
+						{
+							"polys": 56,
+							"texid": 8
+						}, 
+						{
+							"polys": 8,
+							"texid": 9
+						}, 
+						{
+							"polys": 40,
+							"texid": 10
+						}, 
+						{
+							"polys": 57,
+							"texid": 11
+						}, 
+						{
+							"polys": 12,
+							"texid": 12
+						}, 
+						{
+							"polys": 13,
+							"texid": 13
+						}, 
+						{
+							"polys": 8,
+							"texid": 14
+						}, 
+						{
+							"polys": 304,
+							"texid": 15
+						}, 
+						{
+							"polys": 32,
+							"texid": 16
+						}, 
+						{
+							"polys": 60,
+							"texid": 17
+						}, 
+						{
+							"polys": 18,
+							"texid": 18
+						}, 
+						{
+							"polys": 38,
+							"texid": 19
+						}, 
+						{
+							"polys": 124,
+							"texid": 20
+						}
+					],
 					"name": "thegibman",
 					"polys": 1334,
 					"verts": 745

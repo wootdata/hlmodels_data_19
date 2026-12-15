@@ -25,6 +25,36 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 123,
+							"texid": 0
+						}, 
+						{
+							"polys": 1356,
+							"texid": 1
+						}, 
+						{
+							"polys": 490,
+							"texid": 2
+						}, 
+						{
+							"polys": 582,
+							"texid": 3
+						}, 
+						{
+							"polys": 112,
+							"texid": 4
+						}, 
+						{
+							"polys": 701,
+							"texid": 5
+						}, 
+						{
+							"polys": 144,
+							"texid": 6
+						}
+					],
 					"name": "zombeh",
 					"polys": 3508,
 					"verts": 1777

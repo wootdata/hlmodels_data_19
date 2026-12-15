@@ -20,6 +20,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1028,
+							"texid": 0
+						}
+					],
 					"name": "twit",
 					"polys": 1028,
 					"verts": 527

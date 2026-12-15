@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1396,
+							"texid": 0
+						}
+					],
 					"name": "body_2",
 					"polys": 1396,
 					"verts": 736
@@ -35,6 +41,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1342,
+							"texid": 0
+						}, 
+						{
+							"polys": 648,
+							"texid": 1
+						}
+					],
 					"name": "body_3mouth",
 					"polys": 1990,
 					"verts": 1140
@@ -45,6 +61,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1360,
+							"texid": 2
+						}
+					],
 					"name": "body_4",
 					"polys": 1360,
 					"verts": 694
@@ -55,6 +77,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1608,
+							"texid": 2
+						}
+					],
 					"name": "body_5",
 					"polys": 1608,
 					"verts": 823
@@ -65,6 +93,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 384,
+							"texid": 0
+						}, 
+						{
+							"polys": 1599,
+							"texid": 2
+						}
+					],
 					"name": "body_6_7tits_spike",
 					"polys": 1983,
 					"verts": 1024

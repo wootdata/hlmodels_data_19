@@ -4,6 +4,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 782,
+							"texid": 0
+						}
+					],
 					"name": "head_cosplay",
 					"polys": 782,
 					"verts": 409
@@ -14,6 +20,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2299,
+							"texid": 1
+						}
+					],
 					"name": "body_cosplay",
 					"polys": 2299,
 					"verts": 1069
@@ -24,6 +36,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2832,
+							"texid": 1
+						}
+					],
 					"name": "body1_cosplay",
 					"polys": 2832,
 					"verts": 1284
@@ -34,6 +52,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2340,
+							"texid": 1
+						}
+					],
 					"name": "body2_cosplay",
 					"polys": 2340,
 					"verts": 1092
@@ -44,6 +68,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 468,
+							"texid": 2
+						}, 
+						{
+							"polys": 2380,
+							"texid": 3
+						}, 
+						{
+							"polys": 1,
+							"texid": 4
+						}
+					],
 					"name": "Hair_cosplay",
 					"polys": 2849,
 					"verts": 1498

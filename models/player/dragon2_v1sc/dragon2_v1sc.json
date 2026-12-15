@@ -25,6 +25,28 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 126,
+							"texid": 0
+						}, 
+						{
+							"polys": 1421,
+							"texid": 1
+						}, 
+						{
+							"polys": 71,
+							"texid": 2
+						}, 
+						{
+							"polys": 80,
+							"texid": 3
+						}, 
+						{
+							"polys": 205,
+							"texid": 4
+						}
+					],
 					"name": "dragonBody_mod",
 					"polys": 1903,
 					"verts": 994
@@ -35,6 +57,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 114,
+							"texid": 4
+						}
+					],
 					"name": "dragonArms_mod",
 					"polys": 114,
 					"verts": 64
@@ -45,6 +73,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 448,
+							"texid": 5
+						}
+					],
 					"name": "hands",
 					"polys": 448,
 					"verts": 226

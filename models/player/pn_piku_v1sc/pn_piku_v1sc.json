@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2360,
+							"texid": 0
+						}
+					],
 					"name": "piku_reference",
 					"polys": 2360,
 					"verts": 1194

@@ -20,6 +20,36 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 554,
+							"texid": 0
+						}, 
+						{
+							"polys": 10,
+							"texid": 1
+						}, 
+						{
+							"polys": 55,
+							"texid": 2
+						}, 
+						{
+							"polys": 62,
+							"texid": 3
+						}, 
+						{
+							"polys": 4,
+							"texid": 4
+						}, 
+						{
+							"polys": 32,
+							"texid": 5
+						}, 
+						{
+							"polys": 3,
+							"texid": 6
+						}
+					],
 					"name": "crap1",
 					"polys": 720,
 					"verts": 374
@@ -30,6 +60,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 6,
+							"texid": 7
+						}
+					],
 					"name": "glow",
 					"polys": 6,
 					"verts": 8

@@ -25,6 +25,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 174,
+							"texid": 0
+						}, 
+						{
+							"polys": 174,
+							"texid": 1
+						}, 
+						{
+							"polys": 174,
+							"texid": 2
+						}, 
+						{
+							"polys": 174,
+							"texid": 3
+						}
+					],
 					"name": "LoliPirate_Faces_Ref",
 					"polys": 696,
 					"verts": 416
@@ -35,6 +53,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 278,
+							"texid": 4
+						}, 
+						{
+							"polys": 1872,
+							"texid": 5
+						}
+					],
 					"name": "LoliComfty_Head_Ref",
 					"polys": 2150,
 					"verts": 1075
@@ -45,6 +73,28 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 640,
+							"texid": 5
+						}, 
+						{
+							"polys": 217,
+							"texid": 6
+						}, 
+						{
+							"polys": 522,
+							"texid": 7
+						}, 
+						{
+							"polys": 392,
+							"texid": 8
+						}, 
+						{
+							"polys": 54,
+							"texid": 9
+						}
+					],
 					"name": "LoliComfty_Body_Ref",
 					"polys": 1825,
 					"verts": 867
@@ -55,6 +105,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 224,
+							"texid": 10
+						}
+					],
 					"name": "LoliPirate_Eye_Ref",
 					"polys": 224,
 					"verts": 193

@@ -25,6 +25,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1388,
+							"texid": 0
+						}, 
+						{
+							"polys": 184,
+							"texid": 1
+						}
+					],
 					"name": "thantren",
 					"polys": 1572,
 					"verts": 807
@@ -35,6 +45,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 144,
+							"texid": 2
+						}, 
+						{
+							"polys": 1909,
+							"texid": 3
+						}, 
+						{
+							"polys": 1066,
+							"texid": 4
+						}, 
+						{
+							"polys": 22,
+							"texid": 5
+						}
+					],
 					"name": "dau",
 					"polys": 3141,
 					"verts": 1712
@@ -45,6 +73,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2052,
+							"texid": 6
+						}, 
+						{
+							"polys": 1100,
+							"texid": 7
+						}
+					],
 					"name": "thanduoi",
 					"polys": 3152,
 					"verts": 1625
@@ -55,6 +93,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1777,
+							"texid": 8
+						}
+					],
 					"name": "phukien",
 					"polys": 1777,
 					"verts": 1048

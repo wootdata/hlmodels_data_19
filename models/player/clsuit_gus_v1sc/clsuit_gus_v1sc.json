@@ -20,6 +20,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 382,
+							"texid": 0
+						}
+					],
 					"name": "player",
 					"polys": 382,
 					"verts": 202
@@ -30,6 +36,40 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 482,
+							"texid": 1
+						}, 
+						{
+							"polys": 8,
+							"texid": 2
+						}, 
+						{
+							"polys": 376,
+							"texid": 3
+						}, 
+						{
+							"polys": 664,
+							"texid": 4
+						}, 
+						{
+							"polys": 20,
+							"texid": 5
+						}, 
+						{
+							"polys": 150,
+							"texid": 6
+						}, 
+						{
+							"polys": 72,
+							"texid": 7
+						}, 
+						{
+							"polys": 32,
+							"texid": 8
+						}
+					],
 					"name": "hazmat_playermodel_reference",
 					"polys": 1804,
 					"verts": 973

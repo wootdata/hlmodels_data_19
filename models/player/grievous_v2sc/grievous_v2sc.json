@@ -25,6 +25,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 984,
+							"texid": 0
+						}, 
+						{
+							"polys": 612,
+							"texid": 1
+						}, 
+						{
+							"polys": 336,
+							"texid": 2
+						}
+					],
 					"name": "grievous_legs",
 					"polys": 1932,
 					"verts": 1022
@@ -35,6 +49,28 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 584,
+							"texid": 3
+						}, 
+						{
+							"polys": 896,
+							"texid": 4
+						}, 
+						{
+							"polys": 740,
+							"texid": 5
+						}, 
+						{
+							"polys": 660,
+							"texid": 6
+						}, 
+						{
+							"polys": 176,
+							"texid": 7
+						}
+					],
 					"name": "grievous_torso",
 					"polys": 3056,
 					"verts": 1566

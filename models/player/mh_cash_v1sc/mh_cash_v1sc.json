@@ -25,6 +25,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3745,
+							"texid": 0
+						}, 
+						{
+							"polys": 12,
+							"texid": 1
+						}
+					],
 					"name": "jearl",
 					"polys": 3757,
 					"verts": 1058

@@ -4,6 +4,68 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 60,
+							"texid": 0
+						}, 
+						{
+							"polys": 98,
+							"texid": 1
+						}, 
+						{
+							"polys": 136,
+							"texid": 2
+						}, 
+						{
+							"polys": 80,
+							"texid": 3
+						}, 
+						{
+							"polys": 82,
+							"texid": 4
+						}, 
+						{
+							"polys": 54,
+							"texid": 5
+						}, 
+						{
+							"polys": 6,
+							"texid": 6
+						}, 
+						{
+							"polys": 12,
+							"texid": 7
+						}, 
+						{
+							"polys": 26,
+							"texid": 8
+						}, 
+						{
+							"polys": 2,
+							"texid": 9
+						}, 
+						{
+							"polys": 8,
+							"texid": 10
+						}, 
+						{
+							"polys": 6,
+							"texid": 11
+						}, 
+						{
+							"polys": 51,
+							"texid": 12
+						}, 
+						{
+							"polys": 89,
+							"texid": 13
+						}, 
+						{
+							"polys": 4,
+							"texid": 14
+						}
+					],
 					"name": "zombie2/crowbarcop",
 					"polys": 714,
 					"verts": 385

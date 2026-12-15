@@ -20,6 +20,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 523,
+							"texid": 0
+						}
+					],
 					"name": "Massn_reference",
 					"polys": 523,
 					"verts": 294
@@ -30,6 +36,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 62,
+							"texid": 1
+						}
+					],
 					"name": "Massn_Head_reference",
 					"polys": 62,
 					"verts": 34

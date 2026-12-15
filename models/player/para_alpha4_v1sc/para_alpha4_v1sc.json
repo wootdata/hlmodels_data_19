@@ -25,6 +25,48 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 294,
+							"texid": 0
+						}, 
+						{
+							"polys": 68,
+							"texid": 1
+						}, 
+						{
+							"polys": 16,
+							"texid": 2
+						}, 
+						{
+							"polys": 912,
+							"texid": 3
+						}, 
+						{
+							"polys": 27,
+							"texid": 4
+						}, 
+						{
+							"polys": 308,
+							"texid": 5
+						}, 
+						{
+							"polys": 438,
+							"texid": 6
+						}, 
+						{
+							"polys": 770,
+							"texid": 7
+						}, 
+						{
+							"polys": 30,
+							"texid": 8
+						}, 
+						{
+							"polys": 411,
+							"texid": 9
+						}
+					],
 					"name": "gign",
 					"polys": 3274,
 					"verts": 1742
@@ -35,6 +77,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 20,
+							"texid": 10
+						}
+					],
 					"name": "bronstekloshchitkashlema",
 					"polys": 20,
 					"verts": 22

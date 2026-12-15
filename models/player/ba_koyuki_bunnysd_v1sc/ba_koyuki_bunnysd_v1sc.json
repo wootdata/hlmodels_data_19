@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 951,
+							"texid": 0
+						}
+					],
 					"name": "bunny_hair",
 					"polys": 951,
 					"verts": 498
@@ -35,6 +41,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 951,
+							"texid": 1
+						}
+					],
 					"name": "out_bunny_hair",
 					"polys": 951,
 					"verts": 498
@@ -45,6 +57,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 781,
+							"texid": 0
+						}
+					],
 					"name": "bunny_head",
 					"polys": 781,
 					"verts": 494
@@ -55,6 +73,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 450,
+							"texid": 2
+						}
+					],
 					"name": "out_bunny_head",
 					"polys": 450,
 					"verts": 267
@@ -65,6 +89,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 228,
+							"texid": 3
+						}
+					],
 					"name": "bunny_halo",
 					"polys": 228,
 					"verts": 114
@@ -75,6 +105,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 228,
+							"texid": 4
+						}
+					],
 					"name": "out_bunny_halo",
 					"polys": 228,
 					"verts": 114
@@ -85,6 +121,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1160,
+							"texid": 0
+						}
+					],
 					"name": "bunny_twin",
 					"polys": 1160,
 					"verts": 592
@@ -95,6 +137,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1160,
+							"texid": 1
+						}
+					],
 					"name": "out_bunny_twin",
 					"polys": 1160,
 					"verts": 592
@@ -105,6 +153,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1646,
+							"texid": 0
+						}
+					],
 					"name": "bunny_body",
 					"polys": 1646,
 					"verts": 861
@@ -115,6 +169,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1646,
+							"texid": 5
+						}
+					],
 					"name": "out_bunny_body",
 					"polys": 1646,
 					"verts": 861
@@ -125,6 +185,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 377,
+							"texid": 0
+						}
+					],
 					"name": "bunny_op",
 					"polys": 377,
 					"verts": 218
@@ -135,6 +201,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 377,
+							"texid": 5
+						}
+					],
 					"name": "out_bunny_op",
 					"polys": 377,
 					"verts": 218
@@ -145,6 +217,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 642,
+							"texid": 0
+						}
+					],
 					"name": "bunny_leg",
 					"polys": 642,
 					"verts": 345
@@ -155,6 +233,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 642,
+							"texid": 5
+						}
+					],
 					"name": "out_bunny_leg",
 					"polys": 642,
 					"verts": 345

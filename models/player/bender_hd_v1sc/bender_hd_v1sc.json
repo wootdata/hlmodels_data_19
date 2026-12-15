@@ -25,6 +25,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2160,
+							"texid": 0
+						}, 
+						{
+							"polys": 20,
+							"texid": 1
+						}
+					],
 					"name": "BENDER2",
 					"polys": 2180,
 					"verts": 1201

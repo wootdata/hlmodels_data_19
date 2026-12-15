@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2696,
+							"texid": 0
+						}
+					],
 					"name": "MaleKoboldBody",
 					"polys": 2696,
 					"verts": 1372
@@ -35,6 +41,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2386,
+							"texid": 0
+						}
+					],
 					"name": "MaleKoboldHead",
 					"polys": 2386,
 					"verts": 1381
@@ -45,6 +57,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1932,
+							"texid": 0
+						}
+					],
 					"name": "MaleKoboldLegs",
 					"polys": 1932,
 					"verts": 985
@@ -55,6 +73,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 598,
+							"texid": 1
+						}
+					],
 					"name": "KoboldDong",
 					"polys": 598,
 					"verts": 310

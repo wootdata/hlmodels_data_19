@@ -20,11 +20,23 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 864,
+							"texid": 0
+						}
+					],
 					"name": "l_hb_ref",
 					"polys": 864,
 					"verts": 456
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 864,
+							"texid": 0
+						}
+					],
 					"name": "l_hb_ref",
 					"polys": 864,
 					"verts": 456

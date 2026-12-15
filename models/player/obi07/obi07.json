@@ -20,11 +20,31 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 376,
+							"texid": 0
+						}, 
+						{
+							"polys": 112,
+							"texid": 1
+						}
+					],
 					"name": "../dmatch/lowcount/obi07/obi07",
 					"polys": 488,
 					"verts": 246
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 376,
+							"texid": 0
+						}, 
+						{
+							"polys": 112,
+							"texid": 1
+						}
+					],
 					"name": "../dmatch/highcount/obi07/obi07",
 					"polys": 488,
 					"verts": 246

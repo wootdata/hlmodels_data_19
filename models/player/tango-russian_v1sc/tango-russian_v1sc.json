@@ -25,6 +25,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 198,
+							"texid": 0
+						}, 
+						{
+							"polys": 100,
+							"texid": 1
+						}, 
+						{
+							"polys": 388,
+							"texid": 2
+						}
+					],
 					"name": "russian",
 					"polys": 686,
 					"verts": 354

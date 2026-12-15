@@ -25,6 +25,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 497,
+							"texid": 0
+						}, 
+						{
+							"polys": 68,
+							"texid": 1
+						}
+					],
 					"name": "HEV_male_torso_reference",
 					"polys": 565,
 					"verts": 315
@@ -35,6 +45,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1872,
+							"texid": 2
+						}
+					],
 					"name": "HEV_male_legs_reference",
 					"polys": 1872,
 					"verts": 944

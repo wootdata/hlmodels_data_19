@@ -20,11 +20,23 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 372,
+							"texid": 0
+						}
+					],
 					"name": "hanky",
 					"polys": 372,
 					"verts": 194
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 372,
+							"texid": 0
+						}
+					],
 					"name": "hanky_2",
 					"polys": 372,
 					"verts": 194

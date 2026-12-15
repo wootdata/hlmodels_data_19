@@ -25,6 +25,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 762,
+							"texid": 0
+						}, 
+						{
+							"polys": 136,
+							"texid": 1
+						}
+					],
 					"name": "leg",
 					"polys": 898,
 					"verts": 496
@@ -35,6 +45,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1259,
+							"texid": 2
+						}
+					],
 					"name": "head",
 					"polys": 1259,
 					"verts": 704
@@ -45,6 +61,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3527,
+							"texid": 3
+						}
+					],
 					"name": "heir",
 					"polys": 3527,
 					"verts": 1653
@@ -55,6 +77,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 188,
+							"texid": 0
+						}, 
+						{
+							"polys": 3108,
+							"texid": 1
+						}
+					],
 					"name": "body",
 					"polys": 3296,
 					"verts": 1485
@@ -65,6 +97,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1292,
+							"texid": 0
+						}, 
+						{
+							"polys": 1064,
+							"texid": 1
+						}
+					],
 					"name": "amm",
 					"polys": 2356,
 					"verts": 1172
@@ -75,6 +117,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 279,
+							"texid": 1
+						}
+					],
 					"name": "cab",
 					"polys": 279,
 					"verts": 146

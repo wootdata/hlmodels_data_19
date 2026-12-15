@@ -20,11 +20,23 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 452,
+							"texid": 0
+						}
+					],
 					"name": "highcount/chocobo/cho_ref",
 					"polys": 452,
 					"verts": 231
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 452,
+							"texid": 0
+						}
+					],
 					"name": "highcount/chocobo/cho_ref",
 					"polys": 452,
 					"verts": 231

@@ -20,6 +20,84 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 26,
+							"texid": 0
+						}, 
+						{
+							"polys": 45,
+							"texid": 1
+						}, 
+						{
+							"polys": 37,
+							"texid": 2
+						}, 
+						{
+							"polys": 52,
+							"texid": 3
+						}, 
+						{
+							"polys": 108,
+							"texid": 4
+						}, 
+						{
+							"polys": 50,
+							"texid": 5
+						}, 
+						{
+							"polys": 34,
+							"texid": 6
+						}, 
+						{
+							"polys": 26,
+							"texid": 7
+						}, 
+						{
+							"polys": 24,
+							"texid": 8
+						}, 
+						{
+							"polys": 6,
+							"texid": 9
+						}, 
+						{
+							"polys": 11,
+							"texid": 10
+						}, 
+						{
+							"polys": 24,
+							"texid": 11
+						}, 
+						{
+							"polys": 26,
+							"texid": 12
+						}, 
+						{
+							"polys": 24,
+							"texid": 13
+						}, 
+						{
+							"polys": 11,
+							"texid": 14
+						}, 
+						{
+							"polys": 24,
+							"texid": 15
+						}, 
+						{
+							"polys": 42,
+							"texid": 16
+						}, 
+						{
+							"polys": 38,
+							"texid": 17
+						}, 
+						{
+							"polys": 40,
+							"texid": 18
+						}
+					],
 					"name": "valve/models/player/female10tex",
 					"polys": 648,
 					"verts": 326

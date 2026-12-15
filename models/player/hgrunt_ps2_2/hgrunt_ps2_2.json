@@ -20,21 +20,77 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 418,
+							"texid": 0
+						}, 
+						{
+							"polys": 478,
+							"texid": 1
+						}, 
+						{
+							"polys": 217,
+							"texid": 2
+						}
+					],
 					"name": "DM_soldier_mask_lod0",
 					"polys": 1113,
 					"verts": 589
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 340,
+							"texid": 0
+						}, 
+						{
+							"polys": 336,
+							"texid": 1
+						}, 
+						{
+							"polys": 107,
+							"texid": 2
+						}
+					],
 					"name": "DM_soldier_mask_lod1",
 					"polys": 783,
 					"verts": 426
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 284,
+							"texid": 0
+						}, 
+						{
+							"polys": 205,
+							"texid": 1
+						}, 
+						{
+							"polys": 107,
+							"texid": 2
+						}
+					],
 					"name": "DM_soldier_mask_lod2",
 					"polys": 596,
 					"verts": 330
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 172,
+							"texid": 0
+						}, 
+						{
+							"polys": 115,
+							"texid": 1
+						}, 
+						{
+							"polys": 66,
+							"texid": 2
+						}
+					],
 					"name": "DM_soldier_mask_lod3",
 					"polys": 353,
 					"verts": 206

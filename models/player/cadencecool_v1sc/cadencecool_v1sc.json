@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1796,
+							"texid": 0
+						}
+					],
 					"name": "Cadcool1",
 					"polys": 1796,
 					"verts": 916
@@ -35,6 +41,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3344,
+							"texid": 0
+						}
+					],
 					"name": "Cadcool2",
 					"polys": 3344,
 					"verts": 1851
@@ -45,6 +57,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2883,
+							"texid": 0
+						}
+					],
 					"name": "Cadcool3",
 					"polys": 2883,
 					"verts": 1530

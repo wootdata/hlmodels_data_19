@@ -20,6 +20,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 284,
+							"texid": 0
+						}
+					],
 					"name": "basee",
 					"polys": 284,
 					"verts": 144

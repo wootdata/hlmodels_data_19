@@ -25,6 +25,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2931,
+							"texid": 0
+						}, 
+						{
+							"polys": 179,
+							"texid": 1
+						}
+					],
 					"name": "CT_Girl_spy",
 					"polys": 3110,
 					"verts": 1722
@@ -35,6 +45,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 246,
+							"texid": 2
+						}
+					],
 					"name": "xmas_ChoiJiYoon_cap",
 					"polys": 246,
 					"verts": 130

@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3546,
+							"texid": 0
+						}
+					],
 					"name": "4erep96",
 					"polys": 3546,
 					"verts": 1939

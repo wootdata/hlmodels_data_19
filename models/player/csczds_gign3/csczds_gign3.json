@@ -20,6 +20,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1031,
+							"texid": 0
+						}
+					],
 					"name": "gign",
 					"polys": 1031,
 					"verts": 564
@@ -30,6 +36,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 355,
+							"texid": 1
+						}
+					],
 					"name": "gign-head3",
 					"polys": 355,
 					"verts": 199

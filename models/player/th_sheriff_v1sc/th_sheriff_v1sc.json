@@ -10,6 +10,88 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 24,
+							"texid": 0
+						}, 
+						{
+							"polys": 9,
+							"texid": 1
+						}, 
+						{
+							"polys": 89,
+							"texid": 2
+						}, 
+						{
+							"polys": 55,
+							"texid": 3
+						}, 
+						{
+							"polys": 6,
+							"texid": 4
+						}, 
+						{
+							"polys": 8,
+							"texid": 5
+						}, 
+						{
+							"polys": 30,
+							"texid": 6
+						}, 
+						{
+							"polys": 67,
+							"texid": 7
+						}, 
+						{
+							"polys": 24,
+							"texid": 8
+						}, 
+						{
+							"polys": 43,
+							"texid": 9
+						}, 
+						{
+							"polys": 12,
+							"texid": 10
+						}, 
+						{
+							"polys": 20,
+							"texid": 11
+						}, 
+						{
+							"polys": 48,
+							"texid": 12
+						}, 
+						{
+							"polys": 62,
+							"texid": 13
+						}, 
+						{
+							"polys": 24,
+							"texid": 14
+						}, 
+						{
+							"polys": 102,
+							"texid": 15
+						}, 
+						{
+							"polys": 6,
+							"texid": 16
+						}, 
+						{
+							"polys": 99,
+							"texid": 17
+						}, 
+						{
+							"polys": 5,
+							"texid": 18
+						}, 
+						{
+							"polys": 180,
+							"texid": 19
+						}
+					],
 					"name": "lawman2",
 					"polys": 913,
 					"verts": 515
@@ -20,16 +102,57 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 24,
+							"texid": 14
+						}, 
+						{
+							"polys": 4,
+							"texid": 16
+						}, 
+						{
+							"polys": 67,
+							"texid": 17
+						}, 
+						{
+							"polys": 4,
+							"texid": 18
+						}, 
+						{
+							"polys": 138,
+							"texid": 20
+						}
+					],
 					"name": "sheruf_holster",
 					"polys": 237,
 					"verts": 152
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 138,
+							"texid": 20
+						}, 
+						{
+							"polys": 1,
+							"texid": 18
+						}, 
+						{
+							"polys": 2,
+							"texid": 16
+						}, 
+						{
+							"polys": 33,
+							"texid": 17
+						}
+					],
 					"name": "357",
 					"polys": 174,
 					"verts": 107
 				}, 
 				{
+					"meshes": [],
 					"name": "blank",
 					"polys": 0,
 					"verts": 0

@@ -20,6 +20,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1169,
+							"texid": 0
+						}, 
+						{
+							"polys": 796,
+							"texid": 1
+						}
+					],
 					"name": "../Alice/xdm_alice_reference_sms_body",
 					"polys": 1965,
 					"verts": 1026
@@ -30,6 +40,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 120,
+							"texid": 2
+						}, 
+						{
+							"polys": 1445,
+							"texid": 0
+						}
+					],
 					"name": "../Alice/xdm_alice_reference_sms_head",
 					"polys": 1565,
 					"verts": 883
@@ -40,11 +60,18 @@
 		{
 			"models": [
 				{
+					"meshes": [],
 					"name": "blank",
 					"polys": 0,
 					"verts": 0
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 1450,
+							"texid": 0
+						}
+					],
 					"name": "../Alice/xdm_alice_reference_sms_head_detail0",
 					"polys": 1450,
 					"verts": 912
@@ -55,6 +82,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1504,
+							"texid": 1
+						}
+					],
 					"name": "../Alice/xdm_alice_reference_sms_dress",
 					"polys": 1504,
 					"verts": 900
@@ -65,11 +98,18 @@
 		{
 			"models": [
 				{
+					"meshes": [],
 					"name": "blank",
 					"polys": 0,
 					"verts": 0
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 841,
+							"texid": 1
+						}
+					],
 					"name": "../Alice/xdm_alice_reference_sms_dress_detail0",
 					"polys": 841,
 					"verts": 579

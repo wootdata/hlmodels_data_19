@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2536,
+							"texid": 0
+						}
+					],
 					"name": "touhou_cirno3b_c1",
 					"polys": 2536,
 					"verts": 1287
@@ -35,6 +41,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 799,
+							"texid": 0
+						}
+					],
 					"name": "touhou_cirno3b_c2",
 					"polys": 799,
 					"verts": 401
@@ -45,6 +57,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1388,
+							"texid": 0
+						}
+					],
 					"name": "touhou_cirno3b_c3",
 					"polys": 1388,
 					"verts": 624

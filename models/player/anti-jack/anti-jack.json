@@ -20,11 +20,39 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 308,
+							"texid": 0
+						}, 
+						{
+							"polys": 84,
+							"texid": 1
+						}, 
+						{
+							"polys": 240,
+							"texid": 2
+						}
+					],
 					"name": "../dmatch/gman/jack",
 					"polys": 632,
 					"verts": 362
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 308,
+							"texid": 0
+						}, 
+						{
+							"polys": 84,
+							"texid": 1
+						}, 
+						{
+							"polys": 240,
+							"texid": 2
+						}
+					],
 					"name": "../dmatch/gman/jack",
 					"polys": 632,
 					"verts": 362

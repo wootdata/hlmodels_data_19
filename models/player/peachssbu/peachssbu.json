@@ -20,6 +20,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 4718,
+							"texid": 0
+						}, 
+						{
+							"polys": 72,
+							"texid": 1
+						}
+					],
 					"name": "PeachUltimate1",
 					"polys": 4790,
 					"verts": 2037
@@ -30,6 +40,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 850,
+							"texid": 2
+						}, 
+						{
+							"polys": 926,
+							"texid": 3
+						}, 
+						{
+							"polys": 1562,
+							"texid": 4
+						}
+					],
 					"name": "PeachUltimate2",
 					"polys": 3338,
 					"verts": 1646
@@ -40,6 +64,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1768,
+							"texid": 5
+						}, 
+						{
+							"polys": 204,
+							"texid": 6
+						}
+					],
 					"name": "PeachUltimate3",
 					"polys": 1972,
 					"verts": 1030

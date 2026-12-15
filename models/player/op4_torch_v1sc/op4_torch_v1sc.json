@@ -25,6 +25,52 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 147,
+							"texid": 1
+						}, 
+						{
+							"polys": 386,
+							"texid": 2
+						}, 
+						{
+							"polys": 238,
+							"texid": 3
+						}, 
+						{
+							"polys": 245,
+							"texid": 4
+						}, 
+						{
+							"polys": 56,
+							"texid": 5
+						}, 
+						{
+							"polys": 1130,
+							"texid": 0
+						}, 
+						{
+							"polys": 464,
+							"texid": 6
+						}, 
+						{
+							"polys": 24,
+							"texid": 7
+						}, 
+						{
+							"polys": 112,
+							"texid": 8
+						}, 
+						{
+							"polys": 460,
+							"texid": 9
+						}, 
+						{
+							"polys": 158,
+							"texid": 10
+						}
+					],
 					"name": "grunt_torch_wht_ref",
 					"polys": 3420,
 					"verts": 1944

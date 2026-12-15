@@ -4,6 +4,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 224,
+							"texid": 0
+						}
+					],
 					"name": "Rat_Template_Biped1",
 					"polys": 224,
 					"verts": 118

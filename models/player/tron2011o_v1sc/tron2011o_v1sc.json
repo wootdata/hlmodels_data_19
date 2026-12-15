@@ -20,6 +20,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 96,
+							"texid": 0
+						}, 
+						{
+							"polys": 106,
+							"texid": 1
+						}, 
+						{
+							"polys": 405,
+							"texid": 2
+						}
+					],
 					"name": "nanosuit1",
 					"polys": 607,
 					"verts": 321
@@ -30,6 +44,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2960,
+							"texid": 3
+						}
+					],
 					"name": "nanosuit2",
 					"polys": 2960,
 					"verts": 1583

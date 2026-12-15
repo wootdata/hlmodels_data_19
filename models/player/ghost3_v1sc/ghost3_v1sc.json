@@ -25,6 +25,52 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 24,
+							"texid": 0
+						}, 
+						{
+							"polys": 22,
+							"texid": 1
+						}, 
+						{
+							"polys": 78,
+							"texid": 2
+						}, 
+						{
+							"polys": 4,
+							"texid": 3
+						}, 
+						{
+							"polys": 34,
+							"texid": 4
+						}, 
+						{
+							"polys": 22,
+							"texid": 5
+						}, 
+						{
+							"polys": 12,
+							"texid": 6
+						}, 
+						{
+							"polys": 54,
+							"texid": 7
+						}, 
+						{
+							"polys": 6,
+							"texid": 8
+						}, 
+						{
+							"polys": 12,
+							"texid": 9
+						}, 
+						{
+							"polys": 76,
+							"texid": 10
+						}
+					],
 					"name": "Body_Civilian2",
 					"polys": 344,
 					"verts": 195
@@ -35,6 +81,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 40,
+							"texid": 10
+						}, 
+						{
+							"polys": 6,
+							"texid": 11
+						}
+					],
 					"name": "Head_Einstein2",
 					"polys": 46,
 					"verts": 35

@@ -4,31 +4,83 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 250,
+							"texid": 0
+						}, 
+						{
+							"polys": 92,
+							"texid": 1
+						}
+					],
 					"name": "base",
 					"polys": 342,
 					"verts": 218
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 250,
+							"texid": 2
+						}, 
+						{
+							"polys": 116,
+							"texid": 3
+						}
+					],
 					"name": "base_destroyed",
 					"polys": 366,
 					"verts": 224
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 180,
+							"texid": 0
+						}, 
+						{
+							"polys": 92,
+							"texid": 1
+						}
+					],
 					"name": "nobase",
 					"polys": 272,
 					"verts": 170
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 180,
+							"texid": 2
+						}, 
+						{
+							"polys": 116,
+							"texid": 3
+						}
+					],
 					"name": "nobase_destroyed",
 					"polys": 296,
 					"verts": 176
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 89,
+							"texid": 0
+						}
+					],
 					"name": "shellpile",
 					"polys": 89,
 					"verts": 64
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 89,
+							"texid": 2
+						}
+					],
 					"name": "shellpile_destroyed",
 					"polys": 89,
 					"verts": 64

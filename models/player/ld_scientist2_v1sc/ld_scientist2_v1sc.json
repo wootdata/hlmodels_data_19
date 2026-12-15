@@ -25,6 +25,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 403,
+							"texid": 0
+						}, 
+						{
+							"polys": 262,
+							"texid": 1
+						}
+					],
 					"name": "DM_Scientist_Einstein_Biped1",
 					"polys": 665,
 					"verts": 345

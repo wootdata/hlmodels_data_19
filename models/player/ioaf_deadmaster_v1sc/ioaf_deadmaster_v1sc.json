@@ -25,6 +25,36 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1016,
+							"texid": 0
+						}, 
+						{
+							"polys": 120,
+							"texid": 1
+						}, 
+						{
+							"polys": 95,
+							"texid": 2
+						}, 
+						{
+							"polys": 264,
+							"texid": 3
+						}, 
+						{
+							"polys": 136,
+							"texid": 4
+						}, 
+						{
+							"polys": 20,
+							"texid": 5
+						}, 
+						{
+							"polys": 32,
+							"texid": 6
+						}
+					],
 					"name": "deadmaster_head",
 					"polys": 1683,
 					"verts": 646
@@ -35,6 +65,36 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 168,
+							"texid": 7
+						}, 
+						{
+							"polys": 140,
+							"texid": 8
+						}, 
+						{
+							"polys": 950,
+							"texid": 9
+						}, 
+						{
+							"polys": 80,
+							"texid": 10
+						}, 
+						{
+							"polys": 286,
+							"texid": 11
+						}, 
+						{
+							"polys": 64,
+							"texid": 12
+						}, 
+						{
+							"polys": 184,
+							"texid": 13
+						}
+					],
 					"name": "upper_short_uniform",
 					"polys": 1872,
 					"verts": 1024
@@ -45,6 +105,32 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 330,
+							"texid": 14
+						}, 
+						{
+							"polys": 260,
+							"texid": 15
+						}, 
+						{
+							"polys": 208,
+							"texid": 16
+						}, 
+						{
+							"polys": 320,
+							"texid": 17
+						}, 
+						{
+							"polys": 78,
+							"texid": 18
+						}, 
+						{
+							"polys": 1138,
+							"texid": 19
+						}
+					],
 					"name": "low_uniform",
 					"polys": 2334,
 					"verts": 1380
@@ -55,6 +141,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 34,
+							"texid": 20
+						}, 
+						{
+							"polys": 275,
+							"texid": 21
+						}
+					],
 					"name": "prop_small_cpu_hand",
 					"polys": 309,
 					"verts": 180
@@ -65,6 +161,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 496,
+							"texid": 22
+						}, 
+						{
+							"polys": 493,
+							"texid": 23
+						}
+					],
 					"name": "supporter_big_backpack",
 					"polys": 989,
 					"verts": 532
@@ -75,6 +181,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 80,
+							"texid": 24
+						}
+					],
 					"name": "badge_greenteam",
 					"polys": 80,
 					"verts": 42

@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3636,
+							"texid": 0
+						}
+					],
 					"name": "Soldier_reference_prison_guard_body",
 					"polys": 3636,
 					"verts": 1856
@@ -35,6 +41,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2191,
+							"texid": 0
+						}
+					],
 					"name": "Soldier_reference_prison_guard_head",
 					"polys": 2191,
 					"verts": 1125

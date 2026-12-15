@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3052,
+							"texid": 0
+						}
+					],
 					"name": "arm",
 					"polys": 3052,
 					"verts": 1540
@@ -35,6 +41,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1320,
+							"texid": 0
+						}
+					],
 					"name": "body",
 					"polys": 1320,
 					"verts": 709
@@ -45,6 +57,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1216,
+							"texid": 1
+						}
+					],
 					"name": "chrome",
 					"polys": 1216,
 					"verts": 648
@@ -55,6 +73,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1714,
+							"texid": 0
+						}
+					],
 					"name": "leg",
 					"polys": 1714,
 					"verts": 898
@@ -65,6 +89,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3828,
+							"texid": 2
+						}
+					],
 					"name": "op",
 					"polys": 3828,
 					"verts": 1954
@@ -75,6 +105,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1054,
+							"texid": 3
+						}
+					],
 					"name": "hop",
 					"polys": 1054,
 					"verts": 537
@@ -85,6 +121,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2927,
+							"texid": 4
+						}, 
+						{
+							"polys": 98,
+							"texid": 5
+						}
+					],
 					"name": "head",
 					"polys": 3025,
 					"verts": 1769
@@ -95,6 +141,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2017,
+							"texid": 6
+						}
+					],
 					"name": "hair_01",
 					"polys": 2017,
 					"verts": 1377
@@ -105,6 +157,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1674,
+							"texid": 6
+						}
+					],
 					"name": "hair_02",
 					"polys": 1674,
 					"verts": 1163
@@ -115,6 +173,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2649,
+							"texid": 6
+						}
+					],
 					"name": "hair_1",
 					"polys": 2649,
 					"verts": 1587
@@ -125,6 +189,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1324,
+							"texid": 6
+						}
+					],
 					"name": "hair_2",
 					"polys": 1324,
 					"verts": 805
@@ -135,6 +205,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 960,
+							"texid": 7
+						}
+					],
 					"name": "light_glow",
 					"polys": 960,
 					"verts": 82
@@ -145,6 +221,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 960,
+							"texid": 7
+						}
+					],
 					"name": "light_glow",
 					"polys": 960,
 					"verts": 82

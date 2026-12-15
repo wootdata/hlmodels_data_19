@@ -20,6 +20,36 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 372,
+							"texid": 0
+						}, 
+						{
+							"polys": 148,
+							"texid": 1
+						}, 
+						{
+							"polys": 52,
+							"texid": 2
+						}, 
+						{
+							"polys": 124,
+							"texid": 3
+						}, 
+						{
+							"polys": 162,
+							"texid": 4
+						}, 
+						{
+							"polys": 18,
+							"texid": 5
+						}, 
+						{
+							"polys": 44,
+							"texid": 6
+						}
+					],
 					"name": "axis_mg_ref",
 					"polys": 920,
 					"verts": 480

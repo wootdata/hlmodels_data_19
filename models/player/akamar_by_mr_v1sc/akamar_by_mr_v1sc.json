@@ -25,6 +25,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2652,
+							"texid": 0
+						}, 
+						{
+							"polys": 236,
+							"texid": 1
+						}, 
+						{
+							"polys": 50,
+							"texid": 2
+						}
+					],
 					"name": "idkwhy",
 					"polys": 2938,
 					"verts": 1465
@@ -35,6 +49,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1095,
+							"texid": 0
+						}, 
+						{
+							"polys": 270,
+							"texid": 3
+						}, 
+						{
+							"polys": 26,
+							"texid": 4
+						}
+					],
 					"name": "head",
 					"polys": 1391,
 					"verts": 701

@@ -20,6 +20,100 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 120,
+							"texid": 0
+						}, 
+						{
+							"polys": 42,
+							"texid": 1
+						}, 
+						{
+							"polys": 24,
+							"texid": 2
+						}, 
+						{
+							"polys": 45,
+							"texid": 3
+						}, 
+						{
+							"polys": 22,
+							"texid": 4
+						}, 
+						{
+							"polys": 8,
+							"texid": 5
+						}, 
+						{
+							"polys": 13,
+							"texid": 6
+						}, 
+						{
+							"polys": 16,
+							"texid": 7
+						}, 
+						{
+							"polys": 44,
+							"texid": 8
+						}, 
+						{
+							"polys": 24,
+							"texid": 9
+						}, 
+						{
+							"polys": 8,
+							"texid": 10
+						}, 
+						{
+							"polys": 8,
+							"texid": 11
+						}, 
+						{
+							"polys": 8,
+							"texid": 12
+						}, 
+						{
+							"polys": 8,
+							"texid": 13
+						}, 
+						{
+							"polys": 54,
+							"texid": 14
+						}, 
+						{
+							"polys": 28,
+							"texid": 15
+						}, 
+						{
+							"polys": 6,
+							"texid": 16
+						}, 
+						{
+							"polys": 8,
+							"texid": 17
+						}, 
+						{
+							"polys": 20,
+							"texid": 18
+						}, 
+						{
+							"polys": 28,
+							"texid": 19
+						}, 
+						{
+							"polys": 26,
+							"texid": 20
+						}, 
+						{
+							"polys": 10,
+							"texid": 21
+						}, 
+						{
+							"polys": 10,
+							"texid": 22
+						}
+					],
 					"name": "player_template_biped(No_Head)1",
 					"polys": 580,
 					"verts": 309
@@ -30,6 +124,40 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 9,
+							"texid": 23
+						}, 
+						{
+							"polys": 95,
+							"texid": 22
+						}, 
+						{
+							"polys": 12,
+							"texid": 24
+						}, 
+						{
+							"polys": 4,
+							"texid": 25
+						}, 
+						{
+							"polys": 15,
+							"texid": 26
+						}, 
+						{
+							"polys": 12,
+							"texid": 27
+						}, 
+						{
+							"polys": 20,
+							"texid": 28
+						}, 
+						{
+							"polys": 12,
+							"texid": 29
+						}
+					],
 					"name": "player_template_biped(Gordon_Head)1",
 					"polys": 179,
 					"verts": 97

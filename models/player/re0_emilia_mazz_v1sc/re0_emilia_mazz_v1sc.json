@@ -4,6 +4,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 435,
+							"texid": 0
+						}, 
+						{
+							"polys": 2239,
+							"texid": 1
+						}, 
+						{
+							"polys": 123,
+							"texid": 2
+						}, 
+						{
+							"polys": 42,
+							"texid": 3
+						}
+					],
 					"name": "emilia1",
 					"polys": 2839,
 					"verts": 1879
@@ -14,6 +32,28 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1050,
+							"texid": 0
+						}, 
+						{
+							"polys": 206,
+							"texid": 2
+						}, 
+						{
+							"polys": 719,
+							"texid": 1
+						}, 
+						{
+							"polys": 8,
+							"texid": 4
+						}, 
+						{
+							"polys": 482,
+							"texid": 3
+						}
+					],
 					"name": "emilia2",
 					"polys": 2465,
 					"verts": 1751
@@ -24,6 +64,28 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 272,
+							"texid": 4
+						}, 
+						{
+							"polys": 354,
+							"texid": 0
+						}, 
+						{
+							"polys": 1227,
+							"texid": 2
+						}, 
+						{
+							"polys": 387,
+							"texid": 1
+						}, 
+						{
+							"polys": 197,
+							"texid": 3
+						}
+					],
 					"name": "emilia3",
 					"polys": 2437,
 					"verts": 1777
@@ -34,6 +96,36 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 88,
+							"texid": 5
+						}, 
+						{
+							"polys": 418,
+							"texid": 6
+						}, 
+						{
+							"polys": 359,
+							"texid": 0
+						}, 
+						{
+							"polys": 85,
+							"texid": 7
+						}, 
+						{
+							"polys": 941,
+							"texid": 2
+						}, 
+						{
+							"polys": 829,
+							"texid": 1
+						}, 
+						{
+							"polys": 12,
+							"texid": 3
+						}
+					],
 					"name": "emilia4",
 					"polys": 2732,
 					"verts": 1804
@@ -44,6 +136,32 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2,
+							"texid": 4
+						}, 
+						{
+							"polys": 428,
+							"texid": 5
+						}, 
+						{
+							"polys": 681,
+							"texid": 6
+						}, 
+						{
+							"polys": 42,
+							"texid": 0
+						}, 
+						{
+							"polys": 871,
+							"texid": 7
+						}, 
+						{
+							"polys": 490,
+							"texid": 1
+						}
+					],
 					"name": "emilia5",
 					"polys": 2514,
 					"verts": 1750
@@ -54,6 +172,28 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 256,
+							"texid": 5
+						}, 
+						{
+							"polys": 1521,
+							"texid": 6
+						}, 
+						{
+							"polys": 536,
+							"texid": 7
+						}, 
+						{
+							"polys": 209,
+							"texid": 1
+						}, 
+						{
+							"polys": 8,
+							"texid": 4
+						}
+					],
 					"name": "emilia6",
 					"polys": 2530,
 					"verts": 1786
@@ -64,6 +204,28 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 347,
+							"texid": 5
+						}, 
+						{
+							"polys": 22,
+							"texid": 7
+						}, 
+						{
+							"polys": 1644,
+							"texid": 6
+						}, 
+						{
+							"polys": 2,
+							"texid": 8
+						}, 
+						{
+							"polys": 511,
+							"texid": 1
+						}
+					],
 					"name": "emilia7",
 					"polys": 2526,
 					"verts": 1728
@@ -74,6 +236,28 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 252,
+							"texid": 5
+						}, 
+						{
+							"polys": 559,
+							"texid": 7
+						}, 
+						{
+							"polys": 1055,
+							"texid": 6
+						}, 
+						{
+							"polys": 327,
+							"texid": 8
+						}, 
+						{
+							"polys": 196,
+							"texid": 1
+						}
+					],
 					"name": "emilia8",
 					"polys": 2389,
 					"verts": 1745
@@ -84,6 +268,28 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 19,
+							"texid": 5
+						}, 
+						{
+							"polys": 123,
+							"texid": 7
+						}, 
+						{
+							"polys": 41,
+							"texid": 6
+						}, 
+						{
+							"polys": 2188,
+							"texid": 8
+						}, 
+						{
+							"polys": 21,
+							"texid": 1
+						}
+					],
 					"name": "emilia9",
 					"polys": 2392,
 					"verts": 1534
@@ -94,6 +300,32 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 230,
+							"texid": 5
+						}, 
+						{
+							"polys": 739,
+							"texid": 7
+						}, 
+						{
+							"polys": 44,
+							"texid": 0
+						}, 
+						{
+							"polys": 394,
+							"texid": 6
+						}, 
+						{
+							"polys": 445,
+							"texid": 8
+						}, 
+						{
+							"polys": 390,
+							"texid": 1
+						}
+					],
 					"name": "emilia10",
 					"polys": 2242,
 					"verts": 1571
@@ -104,6 +336,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2989,
+							"texid": 7
+						}, 
+						{
+							"polys": 186,
+							"texid": 6
+						}, 
+						{
+							"polys": 40,
+							"texid": 1
+						}
+					],
 					"name": "emilia11",
 					"polys": 3215,
 					"verts": 1820
@@ -114,6 +360,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 122,
+							"texid": 6
+						}
+					],
 					"name": "emilia12",
 					"polys": 122,
 					"verts": 77

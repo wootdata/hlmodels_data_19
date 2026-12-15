@@ -20,6 +20,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 258,
+							"texid": 0
+						}, 
+						{
+							"polys": 296,
+							"texid": 1
+						}, 
+						{
+							"polys": 9,
+							"texid": 2
+						}
+					],
 					"name": "dmatch/lowcount/blaster/blaster",
 					"polys": 563,
 					"verts": 372

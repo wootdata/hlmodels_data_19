@@ -25,6 +25,36 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1176,
+							"texid": 0
+						}, 
+						{
+							"polys": 330,
+							"texid": 1
+						}, 
+						{
+							"polys": 168,
+							"texid": 2
+						}, 
+						{
+							"polys": 168,
+							"texid": 3
+						}, 
+						{
+							"polys": 168,
+							"texid": 4
+						}, 
+						{
+							"polys": 336,
+							"texid": 5
+						}, 
+						{
+							"polys": 336,
+							"texid": 6
+						}
+					],
 					"name": "Flojo",
 					"polys": 2682,
 					"verts": 1413
@@ -35,6 +65,104 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 92,
+							"texid": 7
+						}, 
+						{
+							"polys": 92,
+							"texid": 8
+						}, 
+						{
+							"polys": 92,
+							"texid": 9
+						}, 
+						{
+							"polys": 92,
+							"texid": 10
+						}, 
+						{
+							"polys": 92,
+							"texid": 11
+						}, 
+						{
+							"polys": 92,
+							"texid": 12
+						}, 
+						{
+							"polys": 92,
+							"texid": 13
+						}, 
+						{
+							"polys": 92,
+							"texid": 14
+						}, 
+						{
+							"polys": 92,
+							"texid": 15
+						}, 
+						{
+							"polys": 92,
+							"texid": 16
+						}, 
+						{
+							"polys": 92,
+							"texid": 17
+						}, 
+						{
+							"polys": 92,
+							"texid": 18
+						}, 
+						{
+							"polys": 92,
+							"texid": 19
+						}, 
+						{
+							"polys": 92,
+							"texid": 20
+						}, 
+						{
+							"polys": 92,
+							"texid": 21
+						}, 
+						{
+							"polys": 92,
+							"texid": 22
+						}, 
+						{
+							"polys": 92,
+							"texid": 23
+						}, 
+						{
+							"polys": 92,
+							"texid": 24
+						}, 
+						{
+							"polys": 92,
+							"texid": 25
+						}, 
+						{
+							"polys": 92,
+							"texid": 26
+						}, 
+						{
+							"polys": 92,
+							"texid": 27
+						}, 
+						{
+							"polys": 92,
+							"texid": 28
+						}, 
+						{
+							"polys": 92,
+							"texid": 29
+						}, 
+						{
+							"polys": 92,
+							"texid": 30
+						}
+					],
 					"name": "caras",
 					"polys": 2208,
 					"verts": 1272
@@ -45,6 +173,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2382,
+							"texid": 31
+						}
+					],
 					"name": "xyz",
 					"polys": 2382,
 					"verts": 1269

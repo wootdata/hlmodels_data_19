@@ -4,6 +4,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 960,
+							"texid": 0
+						}
+					],
 					"name": "otisphere",
 					"polys": 960,
 					"verts": 482

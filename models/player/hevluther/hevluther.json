@@ -25,6 +25,40 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 143,
+							"texid": 0
+						}, 
+						{
+							"polys": 46,
+							"texid": 1
+						}, 
+						{
+							"polys": 286,
+							"texid": 2
+						}, 
+						{
+							"polys": 386,
+							"texid": 3
+						}, 
+						{
+							"polys": 488,
+							"texid": 4
+						}, 
+						{
+							"polys": 70,
+							"texid": 5
+						}, 
+						{
+							"polys": 324,
+							"texid": 6
+						}, 
+						{
+							"polys": 279,
+							"texid": 7
+						}
+					],
 					"name": "HEV_male_torso_reference",
 					"polys": 2022,
 					"verts": 1043
@@ -35,6 +69,28 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 800,
+							"texid": 1
+						}, 
+						{
+							"polys": 22,
+							"texid": 0
+						}, 
+						{
+							"polys": 652,
+							"texid": 2
+						}, 
+						{
+							"polys": 608,
+							"texid": 3
+						}, 
+						{
+							"polys": 50,
+							"texid": 7
+						}
+					],
 					"name": "HEV_male_legs_reference",
 					"polys": 2132,
 					"verts": 1085
@@ -45,6 +101,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 535,
+							"texid": 8
+						}, 
+						{
+							"polys": 72,
+							"texid": 9
+						}, 
+						{
+							"polys": 84,
+							"texid": 10
+						}
+					],
 					"name": "scientist_head_Luther_ref",
 					"polys": 691,
 					"verts": 381

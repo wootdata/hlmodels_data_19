@@ -20,6 +20,80 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 30,
+							"texid": 0
+						}, 
+						{
+							"polys": 397,
+							"texid": 1
+						}, 
+						{
+							"polys": 97,
+							"texid": 2
+						}, 
+						{
+							"polys": 55,
+							"texid": 3
+						}, 
+						{
+							"polys": 8,
+							"texid": 4
+						}, 
+						{
+							"polys": 57,
+							"texid": 5
+						}, 
+						{
+							"polys": 187,
+							"texid": 6
+						}, 
+						{
+							"polys": 16,
+							"texid": 7
+						}, 
+						{
+							"polys": 12,
+							"texid": 8
+						}, 
+						{
+							"polys": 60,
+							"texid": 9
+						}, 
+						{
+							"polys": 44,
+							"texid": 10
+						}, 
+						{
+							"polys": 12,
+							"texid": 11
+						}, 
+						{
+							"polys": 4,
+							"texid": 12
+						}, 
+						{
+							"polys": 63,
+							"texid": 13
+						}, 
+						{
+							"polys": 90,
+							"texid": 14
+						}, 
+						{
+							"polys": 222,
+							"texid": 15
+						}, 
+						{
+							"polys": 128,
+							"texid": 16
+						}, 
+						{
+							"polys": 28,
+							"texid": 17
+						}
+					],
 					"name": "DM_Fassn_reference_new",
 					"polys": 1510,
 					"verts": 812

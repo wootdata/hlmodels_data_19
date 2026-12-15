@@ -25,6 +25,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1920,
+							"texid": 0
+						}, 
+						{
+							"polys": 36,
+							"texid": 1
+						}, 
+						{
+							"polys": 388,
+							"texid": 2
+						}
+					],
 					"name": "kanatekoman_kanateko",
 					"polys": 2344,
 					"verts": 1137

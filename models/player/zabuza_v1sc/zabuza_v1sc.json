@@ -25,6 +25,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 482,
+							"texid": 0
+						}, 
+						{
+							"polys": 646,
+							"texid": 1
+						}, 
+						{
+							"polys": 1156,
+							"texid": 2
+						}
+					],
 					"name": "zab4",
 					"polys": 2284,
 					"verts": 1149
@@ -35,6 +49,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 20,
+							"texid": 1
+						}
+					],
 					"name": "zab3",
 					"polys": 20,
 					"verts": 14

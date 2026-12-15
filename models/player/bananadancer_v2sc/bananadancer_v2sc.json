@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1847,
+							"texid": 0
+						}
+					],
 					"name": "Dancer",
 					"polys": 1847,
 					"verts": 917

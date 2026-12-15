@@ -25,6 +25,36 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 383,
+							"texid": 0
+						}, 
+						{
+							"polys": 145,
+							"texid": 1
+						}, 
+						{
+							"polys": 82,
+							"texid": 2
+						}, 
+						{
+							"polys": 138,
+							"texid": 3
+						}, 
+						{
+							"polys": 16,
+							"texid": 4
+						}, 
+						{
+							"polys": 23,
+							"texid": 5
+						}, 
+						{
+							"polys": 258,
+							"texid": 6
+						}
+					],
 					"name": "Alice",
 					"polys": 1045,
 					"verts": 568

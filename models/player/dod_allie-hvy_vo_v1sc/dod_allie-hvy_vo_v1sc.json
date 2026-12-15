@@ -10,6 +10,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 229,
+							"texid": 0
+						}, 
+						{
+							"polys": 679,
+							"texid": 1
+						}
+					],
 					"name": "giHeavySMD",
 					"polys": 908,
 					"verts": 482

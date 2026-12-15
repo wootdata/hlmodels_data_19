@@ -20,6 +20,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 427,
+							"texid": 0
+						}, 
+						{
+							"polys": 252,
+							"texid": 1
+						}, 
+						{
+							"polys": 674,
+							"texid": 2
+						}, 
+						{
+							"polys": 810,
+							"texid": 3
+						}
+					],
 					"name": "ps2_gina(ref)",
 					"polys": 2163,
 					"verts": 1138

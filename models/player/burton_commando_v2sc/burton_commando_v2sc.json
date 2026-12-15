@@ -20,6 +20,7 @@
 		{
 			"models": [
 				{
+					"meshes": [],
 					"name": "idle",
 					"polys": 0,
 					"verts": 0
@@ -30,6 +31,28 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 559,
+							"texid": 0
+						}, 
+						{
+							"polys": 389,
+							"texid": 1
+						}, 
+						{
+							"polys": 196,
+							"texid": 2
+						}, 
+						{
+							"polys": 197,
+							"texid": 3
+						}, 
+						{
+							"polys": 912,
+							"texid": 4
+						}
+					],
 					"name": "PC_soldier_body_reference",
 					"polys": 2253,
 					"verts": 1202
@@ -40,6 +63,36 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 46,
+							"texid": 0
+						}, 
+						{
+							"polys": 12,
+							"texid": 3
+						}, 
+						{
+							"polys": 506,
+							"texid": 5
+						}, 
+						{
+							"polys": 468,
+							"texid": 6
+						}, 
+						{
+							"polys": 1158,
+							"texid": 7
+						}, 
+						{
+							"polys": 336,
+							"texid": 8
+						}, 
+						{
+							"polys": 72,
+							"texid": 9
+						}
+					],
 					"name": "PC_soldier_cmdr_reference",
 					"polys": 2598,
 					"verts": 1331

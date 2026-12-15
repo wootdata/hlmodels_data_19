@@ -20,6 +20,28 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 308,
+							"texid": 0
+						}, 
+						{
+							"polys": 49,
+							"texid": 1
+						}, 
+						{
+							"polys": 87,
+							"texid": 2
+						}, 
+						{
+							"polys": 8,
+							"texid": 3
+						}, 
+						{
+							"polys": 8,
+							"texid": 4
+						}
+					],
 					"name": "DM_Mask_reference",
 					"polys": 460,
 					"verts": 254

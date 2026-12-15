@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1480,
+							"texid": 0
+						}
+					],
 					"name": "biba_fumo_by_gauna",
 					"polys": 1480,
 					"verts": 767

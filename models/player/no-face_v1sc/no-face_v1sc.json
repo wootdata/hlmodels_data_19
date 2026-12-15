@@ -25,6 +25,32 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 950,
+							"texid": 0
+						}, 
+						{
+							"polys": 66,
+							"texid": 1
+						}, 
+						{
+							"polys": 454,
+							"texid": 2
+						}, 
+						{
+							"polys": 62,
+							"texid": 3
+						}, 
+						{
+							"polys": 316,
+							"texid": 4
+						}, 
+						{
+							"polys": 36,
+							"texid": 5
+						}
+					],
 					"name": "NFace",
 					"polys": 1884,
 					"verts": 865

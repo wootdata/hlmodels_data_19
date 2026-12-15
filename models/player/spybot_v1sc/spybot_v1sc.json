@@ -20,6 +20,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1092,
+							"texid": 0
+						}
+					],
 					"name": "spybot",
 					"polys": 1092,
 					"verts": 586

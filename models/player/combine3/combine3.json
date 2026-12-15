@@ -20,6 +20,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3012,
+							"texid": 0
+						}, 
+						{
+							"polys": 746,
+							"texid": 1
+						}
+					],
 					"name": "body1",
 					"polys": 3758,
 					"verts": 1950

@@ -25,6 +25,36 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 652,
+							"texid": 0
+						}, 
+						{
+							"polys": 114,
+							"texid": 1
+						}, 
+						{
+							"polys": 656,
+							"texid": 2
+						}, 
+						{
+							"polys": 144,
+							"texid": 3
+						}, 
+						{
+							"polys": 466,
+							"texid": 4
+						}, 
+						{
+							"polys": 97,
+							"texid": 5
+						}, 
+						{
+							"polys": 401,
+							"texid": 6
+						}
+					],
 					"name": "Ninja_Body",
 					"polys": 2530,
 					"verts": 1421
@@ -35,6 +65,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 640,
+							"texid": 7
+						}, 
+						{
+							"polys": 304,
+							"texid": 3
+						}, 
+						{
+							"polys": 320,
+							"texid": 8
+						}, 
+						{
+							"polys": 76,
+							"texid": 9
+						}
+					],
 					"name": "Ninja_Head",
 					"polys": 1340,
 					"verts": 777

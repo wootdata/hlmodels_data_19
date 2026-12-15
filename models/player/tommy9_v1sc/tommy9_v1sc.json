@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1360,
+							"texid": 0
+						}
+					],
 					"name": "Tommy9",
 					"polys": 1360,
 					"verts": 697

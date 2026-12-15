@@ -20,6 +20,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 382,
+							"texid": 0
+						}
+					],
 					"name": "player",
 					"polys": 382,
 					"verts": 202
@@ -30,6 +36,40 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 42,
+							"texid": 1
+						}, 
+						{
+							"polys": 197,
+							"texid": 2
+						}, 
+						{
+							"polys": 56,
+							"texid": 3
+						}, 
+						{
+							"polys": 101,
+							"texid": 4
+						}, 
+						{
+							"polys": 68,
+							"texid": 5
+						}, 
+						{
+							"polys": 14,
+							"texid": 6
+						}, 
+						{
+							"polys": 22,
+							"texid": 7
+						}, 
+						{
+							"polys": 69,
+							"texid": 8
+						}
+					],
 					"name": "OP4_Shotgun_Ref",
 					"polys": 569,
 					"verts": 307

@@ -20,6 +20,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 120,
+							"texid": 0
+						}, 
+						{
+							"polys": 324,
+							"texid": 1
+						}, 
+						{
+							"polys": 1452,
+							"texid": 2
+						}, 
+						{
+							"polys": 444,
+							"texid": 3
+						}
+					],
 					"name": "Saucer(ref)",
 					"polys": 2340,
 					"verts": 1146

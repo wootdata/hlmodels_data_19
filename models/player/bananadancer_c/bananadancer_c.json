@@ -20,6 +20,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1615,
+							"texid": 0
+						}
+					],
 					"name": "../bananadancer/bananadancer",
 					"polys": 1615,
 					"verts": 884

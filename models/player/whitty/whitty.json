@@ -20,6 +20,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 408,
+							"texid": 0
+						}, 
+						{
+							"polys": 768,
+							"texid": 1
+						}, 
+						{
+							"polys": 768,
+							"texid": 2
+						}, 
+						{
+							"polys": 1536,
+							"texid": 3
+						}
+					],
 					"name": "whittypart1",
 					"polys": 3480,
 					"verts": 1761
@@ -30,6 +48,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1317,
+							"texid": 4
+						}
+					],
 					"name": "whittypart2",
 					"polys": 1317,
 					"verts": 685
@@ -40,6 +64,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 442,
+							"texid": 5
+						}, 
+						{
+							"polys": 2630,
+							"texid": 6
+						}
+					],
 					"name": "whittypart3",
 					"polys": 3072,
 					"verts": 1544
@@ -50,6 +84,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1536,
+							"texid": 7
+						}, 
+						{
+							"polys": 128,
+							"texid": 8
+						}, 
+						{
+							"polys": 408,
+							"texid": 9
+						}
+					],
 					"name": "whittypart4",
 					"polys": 2072,
 					"verts": 1050
@@ -60,6 +108,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 408,
+							"texid": 5
+						}, 
+						{
+							"polys": 2664,
+							"texid": 6
+						}
+					],
 					"name": "whittypart5",
 					"polys": 3072,
 					"verts": 1544
